@@ -1,0 +1,22 @@
+NETWORK TRAFFIC THREAT DETECTOR
+================================
+
+TEST 1: Normal Traffic
+File: normal_traffic.pcap
+Result: PASS
+SYN Retransmissions: 0
+Port Scan: Not Detected
+
+TEST 2: Nmap Port Scan
+File: localhost_scan.pcap
+Result: PASS
+Port Scan: Detected
+
+TEST 3: SYN Retransmission
+File: retransmission_test.pcap
+Result: PASS
+TCP SYN Packets: 2
+SYN Retransmissions: 1
+
+================================
+ALL TESTS COMPLETED
